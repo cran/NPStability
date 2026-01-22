@@ -1,0 +1,9 @@
+29f2376fece09a2b2e706c6081ace08c *DESCRIPTION
+82faf24a39033b0aac7111a1c99ae4dc *NAMESPACE
+fdbf39b287716550d76357e128d81f7d *R/compute_rsi.R
+defe3b56985e254b33d6427095cad98f *R/example_data.R
+1361815ccec14b7470529ea6096e5f0f *R/rsi_biplot.R
+4d5d3ab907ecebd1c70beaa9b62a2da0 *data/example_data.rda
+3a3ddf1a086b494c29aef35931eeac1e *man/compute_rsi.Rd
+2d11857846c7fe96975559cdf03eb87f *man/example_data.Rd
+4db855830ebb6b1a091104e9c40b62e0 *man/rsi_biplot.Rd
